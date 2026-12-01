@@ -6,26 +6,22 @@ SITE REPORT · CHIEF NEVER BLINK · WEEK OF NOV. 30
 
 Foreman Digsby. Night shift. Let's get the record straight before anybody asks. On Nov. 9 at 10:50 PM the south camera caught me crossing the property on business, and a certain pot salesman wrote me up as "the Chupa." For the record: badger. American. *Taxidea taxus.* That report is actionable. I don't practice. Closed matter.
 
-Nobody asked me to run this job. The crew is building Chief Never Blink, a camera that stares straight up all night, and somebody decided it needed a foreman who works nights. Fine. A badger doesn't do anything halfway. Here is where we stand:
+Nobody asked me to run this job. The crew is building Chief Never Blink, a camera that stares straight up all night, and somebody decided it needed a foreman who works nights. Fine. A badger doesn't do anything halfway. Here is where we stand, on the crew's bench:
 
-- DONE: The little computer, the Beelink, arrived Nov. 4. It's loaded and running the sky software.
+- DONE: The computer. It boots in 28 seconds, plays dead through a power cut and gets back up on its own. Tested on purpose, then tested for real when the power went out Nov. 11.
 
-- DONE: It plays dead and gets back up. A test cut on Nov. 10 passed, and when the real power went out on Nov. 11 it was back on and running two minutes later with nobody touching it.
+- DONE: The strongbox. The old NAS is set up with two drives mirrored, and every afternoon the computer copies the night's pictures into it. First haul: 143,530 files. Unplugged the box, unplugged the computer, unplugged both at once. Everything came back. Nobody had to dig anything up.
 
-- DONE: Boot time down from two or three minutes to 28 seconds. One idle network port was holding everybody up. Typical.
+- DONE: The cell router. Pulled the wired internet on Nov. 27 and it switched itself over to cellular without a word. The crew checks in from anywhere over Tailscale. Tail scales. I've got my eye on that one.
 
-- DONE: Load test passed with room to spare. Logo's on the web page. The crew can check in from anywhere over Tailscale. Tail scales. I've got my eye on that one.
+- DONE: Night shift only. They shut off daytime pictures. Finally, somebody else on nights.
 
-- DONE: The tough little network switch is here. The new cell router is on order.
+- STILL WAITING: The Eye. The fella with the lens is still working out how the lens fits the camera. Until then the computer practices on a pretend sky called "Rotating Stars." Seven thousand pictures of it in one night. Commitment. I respect it.
 
-- STILL WAITING: The Eye. The fella with the lens is still working out how the lens fits the camera. Until then the computer practices on a pretend sky called "Rotating Stars."
+- STILL WAITING: The dome and the lid. No heater; it's too dry out here. But there's going to be a cover that swings over the dome by day and out of the way at night, and it has to hold in a 64-mph gust, which is what we got on Oct. 22. The crew wrote to the dome maker for measurements. No answer yet.
 
-- STILL WAITING: The strongbox. The old NAS is wiped clean and waiting for setup. The crew is watching how cold the container gets this winter before deciding how to keep its drives warm.
+Install is set for mid to late spring 2027. Spring. I dig a whole den in a night. Every day past that date is a material breach.
 
-- STILL WAITING: The surge guard for the cable at the container door. Not ordered.
-
-Install is set for mid to late spring 2027. Spring. I dig a whole den in a night. Every delay past that date is a material breach, and I've put it in writing.
-
-One more thing. A woman has been asking what we're doing down here. Wants to know what's in the boxes. Wants to know who I work for. She smiles every time something goes sideways. I don't know her. I don't want to. Bury the cable.
+One more thing. The strongbox keeps going to sleep. Nobody told it to. Nobody can find out why. And there's a woman who keeps asking what we're doing down here, what's in the boxes, who I work for. She smiles when things go sideways. I don't know her. I don't want to. Bury the cable.
 
 Dig it or don't.
