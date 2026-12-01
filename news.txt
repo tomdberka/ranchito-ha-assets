@@ -9,12 +9,19 @@ Foreman Digsby. Night shift. Let's get the record straight before anybody asks. 
 Nobody asked me to run this job. The crew is building Chief Never Blink, a camera that stares straight up all night, and somebody decided it needed a foreman who works nights. Fine. A badger doesn't do anything halfway. Here is where we stand:
 
 - DONE: The little computer, the Beelink, arrived Nov. 4. It's loaded and running the sky software.
+
 - DONE: It plays dead and gets back up. A test cut on Nov. 10 passed, and when the real power went out on Nov. 11 it was back on and running two minutes later with nobody touching it.
+
 - DONE: Boot time down from two or three minutes to 28 seconds. One idle network port was holding everybody up. Typical.
+
 - DONE: Load test passed with room to spare. Logo's on the web page. The crew can check in from anywhere over Tailscale. Tail scales. I've got my eye on that one.
+
 - DONE: The tough little network switch is here. The new cell router is on order.
+
 - STILL WAITING: The Eye. The fella with the lens is still working out how the lens fits the camera. Until then the computer practices on a pretend sky called "Rotating Stars."
+
 - STILL WAITING: The strongbox. The old NAS is wiped clean and waiting for setup. The crew is watching how cold the container gets this winter before deciding how to keep its drives warm.
+
 - STILL WAITING: The surge guard for the cable at the container door. Not ordered.
 
 Install is set for mid to late spring 2027. Spring. I dig a whole den in a night. Every delay past that date is a material breach, and I've put it in writing.
