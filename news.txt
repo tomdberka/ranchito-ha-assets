@@ -1,6 +1,6 @@
 by: digsby
 THE FOREMAN REPORTS FOR DUTY
-SITE REPORT · CHIEF NEVER BLINK · WEEK OF NOV. 30
+TUESDAY SITE REPORT · WEEK OF NOV. 30
 
 [photo: header-digsby-e6d14a12.jpg]
 
@@ -8,7 +8,7 @@ Foreman Digsby. Night shift. On Nov. 9 at 10:50 PM the south camera caught me cr
 
 Nobody asked me to run this job. The crew is building Chief Never Blink, a camera that stares straight up all night, and somebody decided it needed a foreman who works nights. Fine. A badger doesn't do anything halfway. Here is where we stand, on the crew's bench:
 
-- DONE: The computer. It boots in 28 seconds, plays dead through a power cut and gets back up on its own. Tested on purpose, then tested for real when the power went out Nov. 11.
+- DONE: The computer. It boots in 28 seconds, plays dead through a power cut and gets back up on its own. Tested on purpose, then tested for real when the power went out Nov. 11. As of today it's been running on the bench three days and 17 hours straight. Cool, quiet, no complaints. Good.
 
 - DONE: The strongbox. The old NAS is set up with two drives mirrored, and every afternoon the computer copies the night's pictures into it. First haul: 143,530 files. Unplugged the box, unplugged the computer, unplugged both at once. Everything came back.
 
@@ -18,7 +18,7 @@ Nobody asked me to run this job. The crew is building Chief Never Blink, a camer
 
 - STILL WAITING: The Eye. The fella with the lens is still working out how the lens fits the camera. Until then the computer practices on a pretend sky called "Rotating Stars."
 
-- STILL WAITING: The dome and the lid. No heater; it's too dry out here. But there's going to be a cover that swings over the dome by day and out of the way at night, and it has to hold in a 64-mph gust, which is what we got on Oct. 22. The crew wrote to the dome maker for measurements. No answer yet.
+- STILL WAITING: The dome and the lid. No heater; it's too dry out here. But there's going to be a cover that swings over the dome by day and out of the way at night, and it has to hold in a 64-mph gust, which is what we got on Oct. 22. If the power quits, the lid closes itself on a little reserve battery. That's the plan. The crew wrote to the dome maker for measurements. No answer yet.
 
 Install is set for mid to late spring 2027. Spring. I dig a whole den in a night. Every day past that date is a material breach.
 
