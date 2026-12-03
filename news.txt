@@ -1,27 +1,39 @@
-by: digsby
-THE FOREMAN REPORTS FOR DUTY
-TUESDAY SITE REPORT · WEEK OF NOV. 30
+by: owl
+GOOD EVENING, VALLEY: YOUR OWL IS HOME
 
-[photo: header-digsby-e6d14a12.jpg]
+FRESH PELLETS AND WEATHER ON THE 10'S
 
-Foreman Digsby. Night shift. On Nov. 9 at 10:50 PM the south camera caught me crossing the property on business, and a certain pot salesman wrote me up as "the Chupa." For the record: badger. American. *Taxidea taxus.* That report is actionable. I don't practice. Closed matter.
+[photo: header-owl-0d978b64.jpg]
 
-Nobody asked me to run this job. The crew is building Chief Never Blink, a camera that stares straight up all night, and somebody decided it needed a foreman who works nights. Fine. A badger doesn't do anything halfway. Here is where we stand, on the crew's bench:
+Good evening, San Luis Valley! I'm Huurk-Gack, your new weather correspondent, and I am so pleased to finally be on the air. Some of you know me already. I'm the owl on the container. Those are my pellets on the observation deck. You're welcome.
 
-- DONE: The computer. It boots in 28 seconds, plays dead through a power cut and gets back up on its own. Tested on purpose, then tested for real when the power went out Nov. 11. As of today it's been running on the bench three days and 17 hours straight. Cool, quiet, no complaints. Good.
+A little about me. I grew up right here, and when I told the other owls I wanted to study meteorology, they laughed so hard one fell off a fence post. Owls don't do weather, they said. So I flew to the city and did it anyway. Pressure systems, dew points, the whole beautiful business. My classmates all wanted to be the hot weather girl on Southern California TV, or the next Al Roker, and they were not fond of me bringing up last night's supper during the lecture on cold fronts. *Huurk-GACK.* Pardon me. That one's a vole.
 
-- DONE: The strongbox. The old NAS is set up with two drives mirrored, and every afternoon the computer copies the night's pictures into it. First haul: 143,530 files. Unplugged the box, unplugged the computer, unplugged both at once. Everything came back.
+So I came home, and honestly? Luckiest thing that ever happened to me. I found a brand-new container in the middle of nowhere: the finest rodent-spotting perch on a valley floor where, as a lot of people say, all the trees die. Who needs a tree? I have a solar panel.
 
-- DONE: The cell router. Pulled the wired internet on Nov. 27 and it switched itself over to cellular without a word. The crew checks in from anywhere over Tailscale. Tail scales. I've got my eye on that one.
+Now, the weather! My station on the container says today was a gray one, and I mean gray all day: just 21 percent of a clear day's sunshine, which in this valley is practically a solar eclipse. My afternoon look from the cameras showed a lid of cloud from horizon to horizon and bare, dry ground, no snow yet. We bottomed out at 27.5 this morning, sat at 37 at quarter to six, with a southwest wind around 12 and a top gust of 28.6. Humidity 80 percent, dew point near 32, and the pressure has been sliding since last night. You know what that means, students!
 
-- DONE: Night shift only. They shut off daytime pictures. Finally, somebody else on nights.
+Tonight: mostly cloudy, a 50 percent chance of snow, up to an inch possible, a low near 29 and a west wind 10 to 20. Thursday morning keeps a 30 percent chance of snow before the clouds break into partly sunny skies, high near 41. Then another round: snow showers likely after midnight Friday, more on Saturday with a high around 35 and a low near 15. Inside my container it's a cozy 42. Back to you!
 
-- STILL WAITING: The Eye. The fella with the lens is still working out how the lens fits the camera. Until then the computer practices on a pretend sky called "Rotating Stars."
+And mark your calendars: the full Cold Moon, the last supermoon of 2026, rises on Christmas Eve.
 
-- STILL WAITING: The dome and the lid. No heater; it's too dry out here. But there's going to be a cover that swings over the dome by day and out of the way at night, and it has to hold in a 64-mph gust, which is what we got on Oct. 22. If the power quits, the lid closes itself on a little reserve battery. That's the plan. The crew wrote to the dome maker for measurements. No answer yet.
+Pellet report: two voles, one mouse, and a mystery I've decided not to investigate.
 
-Install is set for mid to late spring 2027. Spring. I dig a whole den in a night. Every day past that date is a material breach.
+---
 
-One more thing. The strongbox keeps going to sleep. Nobody told it to. Nobody can find out why. And there's a woman who keeps asking what we're doing down here, what's in the boxes, who I work for. She smiles when things go sideways. I don't know her. I don't want to. Bury the cable.
+by: bob
+THE VALLEY IS A LANDING STRIP, BOYS
 
-Dig it or don't.
+Prairie Bob here. I sell pot. And I have been handed a document. A Colorado travel website wrote up UFO sightings in the San Luis Valley, and it is all true, because I read it.
+
+Strange lights and odd aircraft west of the Great Sand Dunes, going back decades. A watchtower up by Hooper, open since the late '90s, started as a joke by some ranchers, now pulling about 10,000 visitors a year, with 304 sightings written down by hand in a binder. A rock garden out front where people leave their keys, shoes and license plates. You know who leaves their keys behind? Somebody who got took. I sell pot.
+
+Then there's the 2019 deal down by Ute Mountain, just over the line in New Mexico: two hunters report two tall hooded figures and a structure the size of a circus tent. A circus tent, boys. Fifty, sixty feet. That's a container-hauling rig. The county's in on it. I called; they hung up.
+
+Folks out by the watchtower say there's a mile-long ship buried under the property. I went to business school at Cornell, and I can tell you that's prime real estate.
+
+Tried Coast to Coast for confirmation. Lost the signal past Fort Garland. Suspicious.
+
+Prairie Bob's tip for UFO season: wear your hat backwards so they can't tell if you're coming or going. And the trees are gonna die anyhow, so don't park under one.
+
+Lock it down, boys.
