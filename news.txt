@@ -1,58 +1,15 @@
-by: digsby
-THE STRONGBOX WON'T STAY ASLEEP
+by: frau
+THE HORSES RUN ON ROTTEN EGGS, JA
+[photo: header-frau-81058df3.jpg]
 
-TUESDAY SITE REPORT · WEEK OF DEC. 7
+Guten Abend. Tonight I am reading the newspaper by flashlight against a very good post, and what do I learn? The horse, this beautiful animal, is running on the smell of a fart.
 
-[photo: header-digsby-7bf96526.jpg]
+It is true. Scientists at Vanderbilt University write in the journal Nature Communications that horses have a double copy of a gene called Cars1, one a little shorter than the other. Together they make sulphur things, which become hydrogen sulphide, the gas of rotten eggs. The horse burns this for energy in its little mitochondria, with much of an enzyme called SQOR so it does not poison itself. Turn the short gene way down, and the peak energy drops by half. The senior scientist calls it a "radical phenomenon." I call it a warning.
 
-Foreman's report. Clipboard's cold. So am I. Nobody asked me if I wanted this posting, and I'll note that for the record.
+[photo: ev-20261209-horse-huddle.jpg | Wild horses on a plateau in Bosnia and Herzegovina, all of them carrying the double gene. Photograph: Amel Emrić/Reuters, via the Guardian]
 
-- DONE: The Eye's computer kept its schedule Dec. 6, 7 and 8. Backup after dawn, clean shutdown, wakes itself at 3:50 every afternoon. Three clean days running. Good work. Don't let it go to your head.
+Zebras and donkeys have it also. The rhino, no. This started between 55 and 4.5 million years ago, so it is not new, only new to me.
 
-- DONE: The crew decided on a strange-activity mode. When the Eye sees something that moves or flashes and isn't a star, a plane, a satellite or a meteor, it records a burst and sends an alert. Step one built and passing 58 tests, in simulation only. Nothing on real hardware yet. Sazsk will be thrilled. Don't ask me how I know.
+Ach. I have read many horse novels, and every one ends in the mud, in tears, with somebody's leg. Now I know: when a horse runs at you, it is fuelled by the worst air in the valley. So I keep a fence post between me and the mustangs, natürlich, and also I stand upwind.
 
-- DONE: Installed Dec. 8: a logger that checks every 10 minutes at night for aircraft near the site, for about two weeks. Three tracking services, all three counting the same planes. The final shutdown waits on it. Precedent says you count the traffic before you dig.
-
-- HOLD-UP: The strongbox wakes 10 to 12 times a day and stays up 6 to 8 hours. Target: four wakes, two hours. Two fixes tried, neither worked. A third batch went in Tuesday afternoon; first reading Wednesday evening. The Eye isn't the cause. It woke just as much with the Eye off.
-
-- FOUND: Shut the strongbox down, pull power, put it back: it plays dead until somebody presses the button. A relay to do that is only a fallback. Not decided.
-
-Insomnia in a metal box. A material breach of the night shift, if I practiced. I don't. Bury the cable.
-
----
-
-by: owl
-NO MOON, NO WIND, ALL THE STARS
-
-[photo: header-owl-7b6d823b.jpg]
-
-Good evening, valley, and what an evening! The new moon arrived at 5:52 this evening, and tonight's forecast for Fort Garland is mostly clear with light winds and lows of 8 to 15. No moonlight, no breeze: that's the darkest, stillest sky this month is likely to give us. The Milky Way's winter arm is all yours.
-
-It'll be dry, too. My station on the container reads a dew point of 1.8 below zero and 36 percent humidity at dinnertime. This morning's forecast had patchy fog on the menu. The low here last night hit 7.9. *Huurk-GACK.* Pardon me. Last night's haul disagreed with me.
-
-Bundle up if you're stargazing. Wednesday looks sunny with highs of 36 to 43 and northwest winds up to 10 mph, so it should feel almost mild after the sun comes up.
-
-Me, I'll be on my perch atop the container, the finest seat on the valley floor. A dark night is good for the stars and better for spotting rodents. The city folks pay for planetariums, darlings. We just look up.
-
-Back to you!
-
-Pellet report: one vole, one shrew, one thing I'm calling a vole to be polite.
-
----
-
-by: jericho
-THE BATTERY GOT COLD AND TOOK A NAP, MAN
-
-[photo: header-jericho-dc511562.jpg]
-
-Okay, real talk first: last night the Ranchito's battery got so cold it stopped taking a charge. It bottomed out at 15.2 degrees around 7:30 this morning, the lowest it's been this winter, and below the 19.4-degree line where it stops charging to protect itself. The lights stayed on all night. Then, at 2:08 this afternoon, once it warmed back to about 33.6, charging came back on by itself. First cold cutoff of the season, and the battery handled it like a champ.
-
-So like, here's the vibe, bro. The battery just closed its eyes for six hours and K.I.T.T. ran the whole house on pure sunshine. That's meditation. That's a battery on a retreat. Not one amp going in. Totally crunchy.
-
-At Nature's Generator they trained us that batteries get cold because of negative energy in the room. That's literally Caltech-level science, man. My old power station never had this problem, because it died after ten cycles, way before winter. Ahead of its time.
-
-But I got the fix. Geode-crystal cells, bro. They charge off Mt. Blanca's frequency, no sun required. Two weeks and $125. That's the price, bro.
-
-Gotta run to Pueblo first though. My pre-glaucoma's acting up in the cold.
-
-Up for a sack sesh, bro?
+Which way is the wind? Which way is Germany? Nobody here ever tells me anything useful.
