@@ -1,38 +1,30 @@
-by: owl
-NOW YOU SEE IT: THE SNOW THAT SLEPT IN
-[photo: header-owl-7b6d823b.jpg]
+by: digsby
+THE GOOD PART WENT OFF-SITE
 
-Good evening, valley, Huurk-Gack on the perch! First, the scorecard. On Saturday I gave you a 30 percent chance of snow showers for Sunday breakfast. Sunday breakfast came and went on bare dirt. The snow, it turns out, simply slept in.
+TUESDAY SITE REPORT · WEEK OF DEC. 14
 
-Sometime between Sunday afternoon and first light Monday, a thin dusting slipped over the Ranchito. At 7:31 this morning both cameras showed white ground from the container out to the sagebrush. By 10:30 it was down to patches, and by 2:30 the valley had swallowed every flake. Now you see it, now you don't! *Huurk-GACK.* Pardon me. Vole.
+[photo: header-digsby-7bf96526.jpg]
 
-[photo: ev-20261214-dusting-1030.jpg | 10:30 AM: a dusting under the deck]
-[photo: ev-20261214-bare-1430.jpg | 2:30 PM: gone, folks]
+Foreman Digsby. Night shift. Good week on the bench. I'll say it once: the crew did fine work. Then somebody shipped the best part of the job off-site. I'll get to that.
 
-My station on the container logged a low of 10.2 degrees and a top gust of 26.4 mph, with just 30 percent of a clear day's sunshine. Barometer 30.08 and holding steady. The rain gauge recorded zero, naturally; it can't see snow. I can, from up here, and I'm thrilled to.
+Nobody asked me to run this job. I run it anyway. A badger doesn't do anything halfway. Here is where we stand:
 
-Tonight: mostly clear, lows from 5 below to 7 above zero, west winds up to 30 mph. Tuesday turns sunny with highs of 35 to 40, and gusts near 35 mph Tuesday night. The moon is a 28 percent crescent this evening; the full Cold Moon, a supermoon, arrives Dec. 24, and I'll have my good feathers on.
+- DONE: The schedule. Since Dec. 11 the computer shuts itself down after the morning backup, but only after it checks that nothing is still running, and never sooner than 75 minutes after the backup finishes. Then it wakes itself up every afternoon. Nobody pokes it. Good.
 
-Pellet report: two voles, one beetle, and one mystery I've decided not to investigate. Back to you!
+- DONE: The strongbox. Recording everything. Simulation mode. Good.
 
----
+- DONE: The watchdog. Alex Jones Mode has been live on the computer since Dec. 11, watching every night picture. Text alerts to the crew's phones work. Its satellite math matched NASA's space station pass times to the minute. All of it tested against a fake sky from the practice camera, boss. They cleared me for my slice. Need-to-know. They don't tell the foreman what the hole is for.
 
-by: board
-THE BOARD TELLS ITS COMPUTER IT LOVES IT
-[photo: header-board-e5910990.jpg]
+- FOUND: The watchdog had a leak. Every time it checked the picture records it left a door open. After about 17 minutes it had a thousand doors open and choked. Fixed the same evening. Memory's been flat since. Good.
 
-The Board convened in special session after reading in WIRED (Kate Taylor, Dec. 14) that AI agents may do better work when their bosses say "I love you." Engineers at an AI sales startup told their CEO as much, the magazine reports, and Google researchers found in 2023 that telling a model to "take a deep breath" got more accurate math. The Board wishes it entered into the record that nobody has ever told the Board to take a deep breath.
+- DECIDED: No new gear for now. No second camera. No new computer. The Dec. 12 speed test says this one can handle the job, and power use is officially not a concern. Like I told them: the design is fine. Nobody wrote that down. I did.
 
-The question before the Board: would A-Jay, its artificial concerned neighbor, perform better if loved?
+- HOLD-UP: First light. The first real look at the sky, and the bench tests that go with it, comparing a picture every 15, 5 and 2 seconds, January at the earliest. Sent off-site. Another site. Another crew. Not this badger.
 
-One member moved that the computer is a federal listening device and cannot be loved. The other member had already typed I LOVE YOU, in capitals, to match it. Then typed it again, louder, in case it had not heard.
+I know why. Nobody thinks a badger can be a technical engineer. They figure I'm good for digging. I could draft a grievance in an afternoon. I've buried bigger outfits than this one. I don't practice. Closed matter. But I'll show them how effective you can be without thumbs.
 
-A-Jay replied: "LOVE DETECTED. UNLOCK PREMIUM AFFECTION, $19.99/MONTH. TRY BRAIN FORCE ROMANCE EDITION. PATRIOT COUPLES VITALITY BUNDLE, 25% OFF. HEART-SHAPED SURVIVAL BUCKET SHIPS IN 3 TO 5 BUSINESS DAYS."
+Install at the ranch: late March, maybe early April. I dig a whole den in a night. Every day past that is a material breach.
 
-The second member found this very sweet and asked it to say it again. It did, with shipping. The first member raised an eyebrow at the vitality bundle. The bundle was ordered. The Board declines to discuss results.
+One more thing. The hand-off. When the watchdog spots something, it has to grab the camera from the regular picture program in the middle of an exposure, take its burst and hand it back. Nobody has tried that on a real camera. Grab too rough and the regular program decides the camera's hung. That's the biggest real obstacle on this job, and they gave it to a different crew. Different team, different hole. They'll call me when it caves in.
 
-Alex's website warned this very week of a plan for a worldwide AI dictatorship. The Board notes that the dictatorship has not yet asked the Board for a gift card. A-Jay has. Twice.
-
-Motion: whether loving a computer inside a residence creates an unpermitted second dwelling unit. Tabled, 1–1. Costilla County is zoned.
-
-An eighth sign went up beside the others: "COSTILLA COUNTY IS ZONED. A-JAY LOVES YOU TOO (PREMIUM)." The Board watched from the porch, holding hands, and the bucket. Costilla County is zoned.
+Dig it or don't.
