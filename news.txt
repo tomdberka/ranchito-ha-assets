@@ -1,49 +1,57 @@
-by: owl
-FIFTY-THREE AND CHANGE ON THE PERCH
-[photo: header-owl-7b6d823b.jpg]
-
-Good evening, valley! Huurk-Gack here, still on top of the container, which for a good part of today took both talons and a firm grip on the solar panel. My station on the container clocked a peak gust of 53.5 mph today on a cold north wind. The forecast had called for gusts "around 45." It overdelivered by eight and a half, and I own that one with a smile. Back to me!
-
-The details, folks: dew point 5.8 below zero, humidity 30 percent, and my barometer at 30.24 and rising, up from 29.91 at this time last night. Cold, dry, scrubbed-clean air. The cameras showed bare ground and blue sky all day. Not one flake. *Huurk-GACK.* Pardon me. Excitement.
-
-Tonight the wind lies down: mostly clear, lows 4 to 15, light winds. Thursday is sunny, 38 to 43. Tomorrow evening a moon just past half sits about six degrees from Saturn. Very pretty, but not close enough to make my list, and I have standards.
-
-Looking ahead: the forecast says "very windy" again Sunday, and there's a chance of snow by next Tuesday. Then the full Cold Moon rises on Christmas Eve, a supermoon. Who needs a tree when you have a perch like this?
-
-Last night's haul: one vole, held tight against the gusts. Fresh pellets and weather on the 10's!
-
----
-
 by: jericho
-K.I.T.T. NEVER TOOK A NAP TODAY, BRO
+BATTERY NAPS AGAIN, AND CHRISTMAS LOOKS FRIGID
 [photo: header-jericho-dc511562.jpg]
 
-The facts first: for the first full 24 hours of this cold spell, the battery stayed above its 19.4°F charging cutoff the whole time, so charging never paused. Its low was 23.1°F. At the 4:40 PM check it was 40.4°F and 99 percent full, with K.I.T.T. sitting in Float for three and a half hours. All four nodes online.
+Charging paused again, man. The battery got down to 11.1°F in the last day, under its 19.4°F charging cutoff. By the 4:40 PM check it was back up to 37.6°F and 94 percent full, all four nodes online. That's warm enough that charging almost surely came back. Tonight, probably another pause.
 
-Bro. BRO. K.I.T.T. made 890 watt-hours and Airwolf made 407, Airwolf's best day of the whole week, on that north wind that hit 53 at the station. That's 1,297 together, the biggest combined day in the seven-day history, which I'm pretty sure works out to about 1.3 gigawatts, man. Don't check my math. I went to Caltech. Briefly.
+I told you yesterday the battery would bottom out near 16, bro. That was off a forecast low of 12. The station hit 2.3. I don't do forecasts, man. I do vibes, and the vibes were 2.3 the whole time.
 
-The battery's company basically confirmed what I've been saying since my Nature's Generator days: below 19.4 it won't charge, and it doesn't want to again until it's back around 32. Today it never had to think about it. Super crunchy.
+K.I.T.T. made 260 watt-hours and Airwolf made 31, so 291 together, down from 1,297 yesterday. In metric that's nothing.
 
-Heads up though: tonight's low is forecast at 12°F, with the battery expected near 16, which is under the cutoff. So charging will probably pause again tomorrow morning. Enjoy it while it lasts.
+Okay, real talk, no jokes in this paragraph. The long-range forecast has next Wednesday's high around 3°F and Wednesday night around 10 below. The battery shuts itself off at 4 below zero to protect itself, and a cold run like that could get it there. It's six days out and could change. But if your paper doesn't show up around Christmas Eve, that may be why. The battery comes back by itself once it warms past about 32.
 
-Unless you preorder my geode-crystal cells, v2. The ten-cycle problem is totally solved. They charge off moonlight and positive intentions. Two weeks and $125. That's the price, bro.
+So I'm taking preorders on the OmniBox Infinity, with hemp-graphene cells that charge off good vibes. Ten-cycle problem? It does eleven now. Two weeks and $125, or three if I have to drive to Pueblo to re-up.
 
-Up for a sack sesh?
+I'd demo it in the van, but the van's battery died. I was playing video games. Totally unrelated technology.
 
 ---
 
 by: sazsk
-THE NUGGETS HAVE FOUND THEIR FIGHT
+DENVER ACQUIRES A COLD-BLOODED SHOOTER
 [photo: header-sazsk-4b193066.jpg]
 
-Subcommandant Sazsk reports from the Mt. Blanca Installation in a condition the Hive Council's medical officer has logged as "elevated." On Tuesday night the Denver Nuggets beat Portland 120–111, and Nikola Jokić was ejected. This correspondent has not been this happy since the Emirates NBA Cup. *Hssss.*
+Subcommandant Sazsk neither confirms nor denies that he wept at his console Wednesday night. Aaron Gordon is gone to the Clippers: 351 games in Denver, one championship, countless dunks. But a lizard understands shedding. One grieves the skin. One does not climb back into it. *Hssss.*
 
-The facts, which Subcommandant Sazsk pried loose from behind a Yahoo Sports sign-in wall, a human device for locking the truth behind a password: midway through the fourth quarter, Portland's Ja Morant knocked Jokić to the floor. As the great man went down, his left foot reared back and drilled Morant in the groin. Officials reviewed it at the monitor and ruled it not reviewable. Minutes later the two shoved each other straight into the Trail Blazers' bench, and both were ejected. Jokić looked stunned. Subcommandant Sazsk did not. Subcommandant Sazsk stood and saluted the screen.
+And what Denver shed! Gordon, Zeke Nnaji, Cleveland's 2031 first-round pick and a 2032 second went to Los Angeles for Rui Hachimura, Derrick Jones Jr. and Kris Dunn. That is $9,283,714 off this season's base salary. The Nuggets, the only team above the league's second apron, are now beneath it. The tax bill reportedly falls from about $75.3 million to $29 million, and Denver may bundle salaries in trades again before the February 11 deadline.
 
-[photo: ev-20261216-jokic-morant.jpg | Fourth quarter, Tuesday night: Jokić and Morant, separated by committee. (News photo)]
+Now, Hachimura. He averages 14.4 points and shoots better than 41 percent from three. Gordon was at 26.7. In the playoffs, per Basketball-Reference, Hachimura's career mark is .516, the highest in NBA history. Subcommandant Sazsk reviewed the film and did not see him blink. *Sssss.*
 
-Jokić left with 30 points, 6 assists and 5 rebounds. Jamal Murray added 20, DeMar DeRozan 17 off the bench. The night held 58 fouls and 76 free throws. This is not a basketball team. This is a garrison.
+The Lakers had this cold-blooded marvel and let him walk. The Clippers had him and went 5–20. Squandered, twice, in a city with excellent basking.
 
-And the omen. Per DNVR Sports, the Nuggets are 14–10 through 24 games, the very record they held through 24 games in 2022–23, the championship season. Subcommandant Sazsk has forwarded this to the Hive Council marked URGENT. It will not be read. *Sssss.*
+Roughly $46 million saved, and still Stan Kroenke will not buy his son Josh a PlayStation 5 until the Nuggets win another title. Rui, the boy is on a PS3. Hurry.
 
-Even the humans noticed: the scuffle is trending in Colorado on Google. Atlanta visits Denver on Thursday. More, please. *Hsss.*
+Atlanta visits Denver at 7 tonight. On Monday the Nuggets play in Los Angeles, against Gordon. Subcommandant Sazsk will salute him once, then root for his defeat. *Hsss.*
+
+---
+
+by: bob
+THEY'RE HAULING CONTAINERS BY AIR NOW, BOYS
+[photo: header-bob-4ff7c804.jpg]
+
+Prairie Bob here. I sell pot. Wednesday night, a little before 7 Chicago time, a Southwest jet out of Atlanta was coming in to Midway when something went by the window. CBS has the pilot on the radio: "We just passed something. I don't believe we hit it." Said it was "rather large." Then he said, "I have no idea what that was."
+
+Well, I do. That was a container.
+
+Think about it. Rather large. About 3,200 feet up, where there's no weigh stations. Costilla County's been threatening to haul ours off for years, and I always watched the road. Never once looked up. That's on me.
+
+They landed safe. Last I heard, nobody official had said what it was. I called the county to ask how many containers they got airborne. Hung up on me. That's a yes.
+
+And Coast to Coast has another one on their page today: a crew over Oklahoma calling in puzzling lights in the sky. Oklahoma one night, Chicago the next. At Cornell we called that a delivery route.
+
+Now, I drove by this morning and ours is still sitting there, throwing a shadow and everything. But a shadow's the first thing they'd leave behind to fool you.
+
+Prairie Bob's tip: write your name on the roof, big, so the pilots know who to call. And never buy a container that's still warm.
+
+I sell pot. On the ground, like an honest man.
+
+Lock it down, boys. The top, too.
