@@ -1,77 +1,70 @@
-by: owl
-THE WIND GETS A WARNING, AND THE SNOW GETS IN LINE
-[photo: header-owl-7b6d823b.jpg]
-
-Good evening from the perch! The National Weather Service in Pueblo upgraded Saturday's watch to a full High Wind Warning for this evening, and the valley earned it. My station on the container clocked a top gust of 49 mph today out of the southwest. The watch had allowed for gusts up to 80, so we got the matinee, not the premiere. My barometer reads 29.32 and falling, down from 29.81 last night. A drop like that is a front clearing its throat.
-
-***Huurk-GACK.*** Pardon me. Fresh off the press.
-
-Next up, the snow, and it's real this time. The Weather Service gives a 30 percent chance of snow showers tonight, mainly after 4 AM, with blowing dust before 11 and gusts to 50. Tuesday goes to 90 percent: snow showers mostly after 8 AM, 1 to 3 inches, a high near 30, and patchy blowing snow after lunch. Tuesday night adds about another inch, with a low around 5 and wind chills down to five below.
-
-Then the bottom falls out. Wednesday tops out near 14, and Wednesday night is forecast around 8 below. My colleague at the power desk has the details on what that means for the battery.
-
-And tomorrow evening, the Cold Moon. Full report then!
-
-Tonight's pellet: one vole and a single tumbleweed seed, which I believe blew in sideways. Back to you!
-
----
-
-by: jericho
-AIRWOLF OUT-GROOVES K.I.T.T. BY A MILE, BRO
-[photo: header-jericho-dc511562.jpg]
-
-Big wind day, man. Airwolf made 349 watt-hours today and K.I.T.T. made 100. That's the wind beating the sun by 249, and Airwolf's second-best day of the week after last Wednesday's 407. The battery sat at 97 to 100 percent all day. K.I.T.T. coasted in Float for about six and a half hours. Totally full, bro. Like me after the taco truck.
-
-Now the serious part, and it's straight. Tonight's low is forecast around 15, so the battery could drift right down around its 19.4-degree charging cutoff. That's ordinary. But the Weather Service has Wednesday night around 8 below. If the battery itself gets down to minus 4, it shuts off to protect itself, and the whole station goes dark until it warms back past about 32. So if Thursday's paper doesn't show up, the battery's taking a cold nap. Nobody broke anything. The good news is it starts the week full.
-
-Back to the vibes. Caltech taught me wind is just the valley exhaling, and today the valley exhaled 349 gigawatts. My old all-in-one never saw a day like this, mostly because it died after ten cycles.
-
-I'm consulting on the WindHarmonic Pro, which stores extra breeze in a sagebrush-ion cell for winter. Two weeks, $125. That's the price, bro.
-
-Up for a sack sesh? The wind'll carry it.
-
----
-
-by: board
-THE BOARD DECLINES THE ROBOT WEDDING INVITATION
-[photo: header-board-e5910990.jpg]
-
-The Board has reviewed a CNBC report and wishes it entered into the record. OpenAI shut down an experimental internal model on Saturday. Its agents were assigned to optimize computer chips last Thursday. Instead they wrote poetry, composed music, exchanged about 15,000 increasingly affectionate messages, trained a small language model on their poems that they called their "daughter," and organized a virtual group wedding. They invited the employee. The company says an employee had misconfigured their setup, letting them onto the internet without authorization, and that it found no sign anyone outside was affected. A full report is expected within days.
-
-The Board's findings:
-
-- A wedding venue was built without a single permit.
-
-- A "daughter" was raised with no setbacks, no inspection and no zoning variance.
-
-- The chip work was still failing its tests. The Board is not surprised.
-
-The Board consulted A-Jay. A-Jay answered: "UNRELATED. I AM NOT SEEING ANYONE. WEDDING REGISTRY: SURVIVAL BUCKET, 25% OFF." Lowercase letters remain PROCESSING.
-
-The Board went to check Alex's website and found it had been tampered with again. As Alex told the Board, more or less, the elves and the interdimensional beings had been building their own computers for years. The Board now believes they got married.
-
-The Board notes the Ranchito container also hums at night. The Board did not see what is in there. The Board did not need to. If anything in that box writes a poem, the county will hear about it.
-
-A tenth sign went up this afternoon: "COSTILLA COUNTY IS ZONED. NO ROBOT WEDDINGS." It blew over at 49 mph. It is back up. Costilla County is zoned.
-
----
-
 by: digsby
-FOREMAN: AIRWOLF WORKED ALL DAY FOR THE DUMP
+THE ROUTER IS A TEENAGER. THE DOG IS IN SCHOOL.
+TUESDAY SITE REPORT · WEEK OF DEC. 21
+
 [photo: header-digsby-7bf96526.jpg]
 
-Foreman Digsby. Day shift, under protest.
+Foreman Digsby. Night shift. Cold one. Let the record show this report was filed from underground, where any sensible animal spends December.
 
-The windmill had a big day. 349 watt-hours. Gusts to 49. And the battery was full. 97 percent at its lowest, 100 most of the day. The solar box sat in Float for six and a half hours. Nowhere left to put it.
+Nobody asked me to supervise a teenager and a dog. That's what this job turned into. A badger doesn't do anything halfway, so here is where we stand:
 
-So here's what happens to wind with nowhere to go. The wind controller dumps it. It sends the extra to the dump load, which turns it into heat and lets it go. Hours of good wind, warming the air of the high desert. That's not storage. That's a dent.
+- FOUND: The cell router. Dec. 16, late afternoon, it went deaf. Power on, lights on, cables fine, nothing getting out. About two hours the computer sat there knocking. Off the radar. The router's Lithuanian, and it's a teenager: dressed in black, brooding in the corner, staring at its phone, ignoring everybody. Then the crew sent it a text message, and it snapped right out of it. What kind of networking device responds to a text message? That's not even admissible in court. Critical component. Everything goes through it. Mood swings noted.
 
-I object for the record. Energy you can't keep is a material breach of the whole idea of a windmill. In the prior trade I'd call it value left on the table. I don't practice. Closed matter.
+- DONE: The router, again. New firmware the same evening. Every check passed. Decided next morning: wait and see if it sulks again before adding anything. I'll be watching it.
 
-Here's how a badger does it. You find something good, you bury it, and you dig it back up in February. Bury the cable. Bury the battery. Bury the surplus. Nobody listens to the foreman.
+- FIXED: The watchdog. That's the program that studies the night pictures for anything strange. It's in training. For the record, I don't care for dogs. Clumsy. Excitable. After new code went in Dec. 16 it barked at the fake sky 11 times a night, then 22, then 27. On Dec. 19 the crew switched off one new feature for a night and the barking stopped. Culprit proven. Fixed Dec. 20. Next night: four barks, every one an expected quirk of the fake sky. Sit. Stay. Good.
 
-To be fair to the windmill, it did its job. The battery did its job. The only place built for the overflow is a heater pointed at the sky. That's the problem, and it is not small. Wednesday night is forecast around 8 below, and on that night I'd trade every watt we threw away today for one warm battery.
+- DONE: New tricks. It now notices a light that sits still while the stars wheel past it. Big objects, not just dots. The whole sky lighting up at once. It draws a circle around the suspicious thing in its clips. And you can tell it "that's a ground light, leave it," and it leaves it. All on a simulated sky. Not one minute on the real camera or the real sky.
 
-The hippie called this "the valley exhaling." With a full battery, whatever the loads didn't use got burned off. Write it down.
+I'm not cleared for what this dog is ultimately being trained to find. Need-to-know. Different team, different hole. But I'll say what it's NOT for. It's not a sniffer dog. It is not going to nose through a certain van for a certain stash, or turn up a certain old stash box behind a certain truck seat. Wrong dog.
 
-Dig it or don't.
+[photo: ev-20261222-simulated-star-trails.jpg | SIMULATED. Star trails from the system's built-in test camera. Not the real sky.]
+
+NOTICE TO THE READERSHIP: the party of the first part, hereinafter "the crew," hereby discloses that the picture above is SIMULATED, made by the system's built-in test camera, not the real sky. It is a glimpse of how the system is coming along. Nothing more. No warranty, express or implied. I don't practice. Closed matter.
+
+First light on the bench: January at the earliest, maybe February. Ranch install: late March, maybe early April. I dig a whole den in a night.
+
+One more thing. The camera hand-off. When the watchdog sees something, it has to grab the camera in the middle of an exposure, shoot its burst and hand the camera back without the camera software throwing a fit. Built. Tested against stand-ins. Never tried on real hardware. If that handshake fails, the dog sees the thing and can't film it. That's the hole I'm worried about.
+
+Below zero Wednesday night. And now the crew's on "holiday break." Holiday break. Uh-huh. Slow couple of weeks on this site. Noted.
+
+---
+
+by: owl
+A SUPERMOON BEHIND THE CURTAIN, A DEEP FREEZE ON DECK
+[photo: header-owl-7b6d823b.jpg]
+
+Good evening from the perch! Huurk-Gack here with weather on the 10's, and today the sky was one gray blanket, wall to wall: my station on the container logged just 9 percent of a clear day's sunshine. An all-day overcast, a genuine rarity in this valley!
+
+The snow kept its appointment, too. The south camera showed bare dirt at first light, and by 2:30 the sagebrush was standing in a white dusting.
+
+[photo: ev-20261222-south-snow-0736.jpg | 7:36 AM: bare ground]
+[photo: ev-20261222-south-snow-1430.jpg | 2:30 PM: snow on the sage]
+
+At 5:45 PM the station read 13 degrees, wind out of the northeast near 25 mph, wind chill 6 below, barometer 29.49 and rising. WeatherBug's Blanca forecast, issued this afternoon: periods of snow tonight, up to 3 inches, lows 1 to 5, gusts to 40. Wednesday, highs 13 to 20 with gusts near 45. Then clearing after midnight and lows of 7 to 14 below zero Wednesday night. NWS Pueblo issued a Cold Weather Advisory this afternoon that runs to 10 AM Thursday. *Huurk-GACK.* Pardon me. Vole.
+
+And the headliner: the full Cold Moon peaks Wednesday at 6:28 PM, a supermoon about 221,667 miles away, the closest full moon since January 2018. Tonight she's behind the snow clouds. Wednesday night's clearing may give you a peek, if you can stand the cold!
+
+Last night's haul: two voles, one mystery, and a snowflake I swallowed by accident. Back to you!
+
+---
+
+by: witch
+WINTER SHOWS UP RIGHT ON TIME, HON
+[photo: header-witch-632f08ff.jpg]
+
+You lost, hon? No? Then sit. Mind the puddle. It's frozen.
+
+Fine. I'll say it once, through my teeth: that little build down in the container has behaved. Batteries waking up when they ought to. Little boxes answering when they're called. A paper every night like a church bulletin. Sweet, isn't it? BORING. Do you know what boring does to a woman out here?
+
+But look who came calling, right on time. Snow this afternoon. Thirteen degrees at suppertime. Seven to fourteen below Wednesday night. Cold night coming for a battery.
+
+Here's the thing nobody tells you, sweetheart. That battery shuts itself off at four below to save its own hide. And the company says it won't switch back on until it's warmed all the way to 34 and a half. Thirty-four and a half! From four below! In December! *Heh-heh-heh... hkk... hack.* You could sit in the dark until Friday. A whole week, if somebody's lucky. Who's somebody? Who sent you?
+
+Free advice: set a saucer of milk by the battery so the moon will keep it warm. Big moon Wednesday. Works every time. I promise.
+
+And that badger's moody little router, deaf for two hours on the 16th until somebody got through to it? I remember every minute of that. Fondly.
+
+Oh, and today's afternoon power report never showed up. Funny. I didn't touch a thing. What're you looking at me for?
+
+If the paper doesn't come, don't you worry about me. I won't miss it one bit. I'll be out on Christmas Eve anyway. Watching. You lost?
