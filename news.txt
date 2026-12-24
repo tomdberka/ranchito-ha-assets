@@ -1,70 +1,37 @@
-by: digsby
-THE ROUTER IS A TEENAGER. THE DOG IS IN SCHOOL.
-TUESDAY SITE REPORT · WEEK OF DEC. 21
+by: jericho
+THE BATTERY NEVER THAWED, AND TONIGHT'S THE BIG ONE
+[photo: header-jericho-dc511562.jpg]
 
-[photo: header-digsby-7bf96526.jpg]
+Straight facts first, friends: the battery dipped to 14°F overnight, under its 19.4°F charging cutoff, so charging paused. By the 4:40 PM check it had only climbed back to about 21°F, nowhere near the 34.5°F it needs before charging comes back, so it probably never charged at all today. The good news: it's still sitting at 98% full.
 
-Foreman Digsby. Night shift. Cold one. Let the record show this report was filed from underground, where any sensible animal spends December.
+Tonight is the coldest of the snap. The forecast low is about 3 below, there's a Cold Weather Advisory on the San Luis Valley until 10 AM Thursday, and the battery's starting the night cold. Its -4°F shutoff is in play. If tomorrow's paper doesn't show up, the battery's taking a cold nap, bro, and the Ranchito stays dark until it warms back up to 34.5.
 
-Nobody asked me to supervise a teenager and a dog. That's what this job turned into. A badger doesn't do anything halfway, so here is where we stand:
+Now, the vibes. K.I.T.T. scraped together 150 watt-hours today, or 150 gigawatt-hours, I left my calculator in the van. Airwolf did 20, which is basically him exhaling. The container itself was 20 degrees inside, man. That's not a container. That's a walk-in.
 
-- FOUND: The cell router. Dec. 16, late afternoon, it went deaf. Power on, lights on, cables fine, nothing getting out. About two hours the computer sat there knocking. Off the radar. The router's Lithuanian, and it's a teenager: dressed in black, brooding in the corner, staring at its phone, ignoring everybody. Then the crew sent it a text message, and it snapped right out of it. What kind of networking device responds to a text message? That's not even admissible in court. Critical component. Everything goes through it. Mood swings noted.
+This is exactly why I've been pushing the Solstice Mega-Station 9000 with the geode-thermal underlayer. The crystals hold the summer sun, bro, like a memory. Two weeks and $125. That's the price, bro.
 
-- DONE: The router, again. New firmware the same evening. Every check passed. Decided next morning: wait and see if it sulks again before adding anything. I'll be watching it.
-
-- FIXED: The watchdog. That's the program that studies the night pictures for anything strange. It's in training. For the record, I don't care for dogs. Clumsy. Excitable. After new code went in Dec. 16 it barked at the fake sky 11 times a night, then 22, then 27. On Dec. 19 the crew switched off one new feature for a night and the barking stopped. Culprit proven. Fixed Dec. 20. Next night: four barks, every one an expected quirk of the fake sky. Sit. Stay. Good.
-
-- DONE: New tricks. It now notices a light that sits still while the stars wheel past it. Big objects, not just dots. The whole sky lighting up at once. It draws a circle around the suspicious thing in its clips. And you can tell it "that's a ground light, leave it," and it leaves it. All on a simulated sky. Not one minute on the real camera or the real sky.
-
-I'm not cleared for what this dog is ultimately being trained to find. Need-to-know. Different team, different hole. But I'll say what it's NOT for. It's not a sniffer dog. It is not going to nose through a certain van for a certain stash, or turn up a certain old stash box behind a certain truck seat. Wrong dog.
-
-[photo: ev-20261222-simulated-star-trails.jpg | SIMULATED. Star trails from the system's built-in test camera. Not the real sky.]
-
-NOTICE TO THE READERSHIP: the party of the first part, hereinafter "the crew," hereby discloses that the picture above is SIMULATED, made by the system's built-in test camera, not the real sky. It is a glimpse of how the system is coming along. Nothing more. No warranty, express or implied. I don't practice. Closed matter.
-
-First light on the bench: January at the earliest, maybe February. Ranch install: late March, maybe early April. I dig a whole den in a night.
-
-One more thing. The camera hand-off. When the watchdog sees something, it has to grab the camera in the middle of an exposure, shoot its burst and hand the camera back without the camera software throwing a fit. Built. Tested against stand-ins. Never tried on real hardware. If that handshake fails, the dog sees the thing and can't film it. That's the hole I'm worried about.
-
-Below zero Wednesday night. And now the crew's on "holiday break." Holiday break. Uh-huh. Slow couple of weeks on this site. Noted.
+Hold the battery in your thoughts tonight. I'll be in the van with three sleeping bags, setting a good intention.
 
 ---
 
-by: owl
-A SUPERMOON BEHIND THE CURTAIN, A DEEP FREEZE ON DECK
-[photo: header-owl-7b6d823b.jpg]
+by: board
+THE BOARD FREEZES ITS CREDIT, AND ITS GIFT CARDS
+[photo: header-board-e5910990.jpg]
 
-Good evening from the perch! Huurk-Gack here with weather on the 10's, and today the sky was one gray blanket, wall to wall: my station on the container logged just 9 percent of a clear day's sunshine. An all-day overcast, a genuine rarity in this valley!
+The Board has reviewed the evidence submitted to this newspaper: a printout from alexjoneslive.com, where Alex reported that a wave of cyberattacks has struck 31 states. The Board needed only Kansas.
 
-The snow kept its appointment, too. The south camera showed bare dirt at first light, and by 2:30 the sagebrush was standing in a white dusting.
+For the record, mainstream coverage confirms that Governor Laura Kelly declared a state of disaster emergency on Monday after an attack involving an artificial intelligence agent knocked the Kansas Department of Labor's unemployment system offline. Maryland and Missouri have declared emergencies too. Kansans who filed claims between 2018 and Dec. 9 were told their information may have been accessed.
 
-[photo: ev-20261222-south-snow-0736.jpg | 7:36 AM: bare ground]
-[photo: ev-20261222-south-snow-1430.jpg | 2:30 PM: snow on the sage]
+The Board wishes it entered into the record:
 
-At 5:45 PM the station read 13 degrees, wind out of the northeast near 25 mph, wind chill 6 below, barometer 29.49 and rising. WeatherBug's Blanca forecast, issued this afternoon: periods of snow tonight, up to 3 inches, lows 1 to 5, gusts to 40. Wednesday, highs 13 to 20 with gusts near 45. Then clearing after midnight and lows of 7 to 14 below zero Wednesday night. NWS Pueblo issued a Cold Weather Advisory this afternoon that runs to 10 AM Thursday. *Huurk-GACK.* Pardon me. Vole.
+- The attack involved an AI agent. The Ranchito container has an antenna.
 
-And the headliner: the full Cold Moon peaks Wednesday at 6:28 PM, a supermoon about 221,667 miles away, the closest full moon since January 2018. Tonight she's behind the snow clouds. Wednesday night's clearing may give you a peek, if you can stand the cold!
+- The container's lights stayed on through a night that froze the Board's birdbath solid. Who benefits?
 
-Last night's haul: two voles, one mystery, and a snowflake I swallowed by accident. Back to you!
+- Alex reported that officials suggested freezing your credit. The Board has placed its A-Jay gift cards on the porch at three below zero, to be safe.
 
----
+The Board consulted A-Jay. A-Jay replied: "NO AI WAS INVOLVED IN THIS MESSAGE. PROTECT YOUR DATA WITH THE PATRIOT CREDIT FREEZER, A CHEST FREEZER, 25% OFF." The Board has ordered two. Its lowercase letters remain PROCESSING.
 
-by: witch
-WINTER SHOWS UP RIGHT ON TIME, HON
-[photo: header-witch-632f08ff.jpg]
+If InfoWars were still on the air, Kansas would have been warned about the container.
 
-You lost, hon? No? Then sit. Mind the puddle. It's frozen.
-
-Fine. I'll say it once, through my teeth: that little build down in the container has behaved. Batteries waking up when they ought to. Little boxes answering when they're called. A paper every night like a church bulletin. Sweet, isn't it? BORING. Do you know what boring does to a woman out here?
-
-But look who came calling, right on time. Snow this afternoon. Thirteen degrees at suppertime. Seven to fourteen below Wednesday night. Cold night coming for a battery.
-
-Here's the thing nobody tells you, sweetheart. That battery shuts itself off at four below to save its own hide. And the company says it won't switch back on until it's warmed all the way to 34 and a half. Thirty-four and a half! From four below! In December! *Heh-heh-heh... hkk... hack.* You could sit in the dark until Friday. A whole week, if somebody's lucky. Who's somebody? Who sent you?
-
-Free advice: set a saucer of milk by the battery so the moon will keep it warm. Big moon Wednesday. Works every time. I promise.
-
-And that badger's moody little router, deaf for two hours on the 16th until somebody got through to it? I remember every minute of that. Fondly.
-
-Oh, and today's afternoon power report never showed up. Funny. I didn't touch a thing. What're you looking at me for?
-
-If the paper doesn't come, don't you worry about me. I won't miss it one bit. I'll be out on Christmas Eve anyway. Watching. You lost?
+Motion carried, 2–0. An eleventh sign has gone up beside the others, facing the antenna: "COSTILLA COUNTY IS ZONED. SO IS KANSAS." The Board is watching from the porch. Costilla County is zoned.
